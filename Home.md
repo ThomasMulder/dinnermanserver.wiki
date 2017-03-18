@@ -1,0 +1,1 @@
+This repository contains the source code for the server side of the Dinnerman application, the other side being an Android app which allows users to obtain, schedule and maintain cooking recipes based on ingredients, allergens, variety or other preferences. This application was developed for the Bachelor course DBL App Development.
